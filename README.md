@@ -1,1 +1,1 @@
-<img width="1560" height="1008" alt="Mor ve Yıldızlı Rüya Evreni" src="https://github.com/user-attachments/assets/aead88b9-b92f-4660-9318-df3f7cc076e7" />
+<img width="1560" height="1008" alt="original_image_black_background" src="https://github.com/user-attachments/assets/7141dc31-6cca-4148-adfa-6053da0cebe5" />
